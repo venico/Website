@@ -4117,14 +4117,11 @@
       "publishedAt": "2026-11-28T14:25:08+00:00",
       "date": "2026-11-28",
       "firstSeen": "2026-12-01",
-      "score": 49.0,
+      "score": 46.0,
       "issueDate": "2026-11-29",
       "images": [
         {
           "url": "https://www.carbodydesign.com/media/2026/11/Yukinoko-Concept-Design-Panel-by-Tatsuyoshi-Ohmiya-01-720x540.jpg"
-        },
-        {
-          "url": "https://bufferapp.com/add?text=Tatsuyoshi Ohmiya wins World Car Design Student Award&url=https://www.carbodydesign.com/2026/11/tatsuyoshi-ohmiya-wins-world-car-design-student-award/&picture=https://www.carbodydesign.com/media/2026/11/Yukinoko-Concept-Design-Panel-by-Tatsuyoshi-Ohmiya-01-720x540.jpg"
         }
       ],
       "titleZh": "日本工业设计学生获世界汽车设计学生奖",
@@ -4148,7 +4145,7 @@
       },
       "heat": {
         "recency": 10.0,
-        "media": 6.0,
+        "media": 3.0,
         "completeness": 9.1,
         "source": 24.0
       }
