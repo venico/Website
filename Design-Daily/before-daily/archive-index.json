@@ -517,5 +517,20 @@
     "url": "https://github.com/venico/Design-Daily-Archive/releases/download/archive-2026-12-01_2026-12-01/2026-12-01_2026-12-01.zip",
     "assetId": 872802723,
     "verified": true
+  },
+  {
+    "batch": "2026-12-02_2026-12-02",
+    "dates": [
+      "2026-12-02"
+    ],
+    "articles": 49,
+    "files": 545,
+    "images": 541,
+    "bytes": 231787683,
+    "sha256": "3c6a6181b8b5e2b6dfb0c878f7600cc14d99831744053af73e622577e4237f3c",
+    "tag": "archive-2026-12-02_2026-12-02",
+    "url": "https://github.com/venico/Design-Daily-Archive/releases/download/archive-2026-12-02_2026-12-02/2026-12-02_2026-12-02.zip",
+    "assetId": 882791670,
+    "verified": true
   }
 ]
