@@ -3066,12 +3066,28 @@
       "summary": "This Retro Bluetooth Speaker Turns Volume Changes Into a Pixel Display A Bluetooth speaker can sit on your desk all day without giving you much to look at besides a fabric grille. That’s fine until",
       "source": "Yanko Design",
       "category": "用户体验设计",
-      "image": null,
+      "image": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-01.jpg",
       "publishedAt": "2026-12-23T11:07:27+00:00",
       "date": "2026-12-23",
       "firstSeen": "2026-12-24",
-      "score": 46.3,
-      "images": [],
+      "score": 61.3,
+      "images": [
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-01.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-02.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-04.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-05.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-retro-bluetooth-speaker-turns-volume-changes-into-a-pixel-display/syitrem-n200-retro-desktop-bluetooth-speaker-03.jpg"
+        }
+      ],
       "titleZh": "音箱用点阵画面回应旋钮动作",
       "summaryZh": "这款复古音箱将橙色旋钮和点阵显示屏并置，调节音量时屏幕会随操作变化。",
       "reading": {
@@ -3093,7 +3109,7 @@
       },
       "heat": {
         "recency": 15.0,
-        "media": 0.0,
+        "media": 15.0,
         "completeness": 16.3,
         "source": 15.0
       }
