@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:57:33.320954+08:00",
+  "updatedAt": "2026-12-28T09:58:27.733410+08:00",
   "sources": [
     {
       "name": "Dezeen",
@@ -8,7 +8,7 @@
       "category": "工业设计",
       "ok": true,
       "count": 50,
-      "latestPublishedAt": "2026-12-26T18:00:00+00:00"
+      "latestPublishedAt": "2026-12-27T11:00:00+00:00"
     },
     {
       "name": "designboom",
@@ -17,7 +17,7 @@
       "category": "空间设计",
       "ok": true,
       "count": 10,
-      "latestPublishedAt": "2026-12-26T21:35:56+00:00"
+      "latestPublishedAt": "2026-12-27T21:35:53+00:00"
     },
     {
       "name": "Yanko Design",
@@ -26,7 +26,7 @@
       "category": "工业设计",
       "ok": true,
       "count": 16,
-      "latestPublishedAt": "2026-12-27T00:30:02+00:00"
+      "latestPublishedAt": "2026-12-28T00:30:42+00:00"
     },
     {
       "name": "Smashing Magazine",
@@ -71,7 +71,7 @@
       "category": "视觉设计",
       "ok": true,
       "count": 25,
-      "latestPublishedAt": "2026-12-26T17:00:00+00:00"
+      "latestPublishedAt": "2026-12-27T17:22:27+00:00"
     },
     {
       "name": "UX Collective",
@@ -80,7 +80,7 @@
       "category": "用户体验设计",
       "ok": true,
       "count": 10,
-      "latestPublishedAt": "2026-12-25T19:21:35+00:00"
+      "latestPublishedAt": "2026-12-27T14:03:39+00:00"
     },
     {
       "name": "UX Planet",
@@ -89,7 +89,7 @@
       "category": "用户体验设计",
       "ok": true,
       "count": 10,
-      "latestPublishedAt": "2026-12-25T16:51:58+00:00"
+      "latestPublishedAt": "2026-12-27T17:02:52+00:00"
     },
     {
       "name": "Codrops",
@@ -143,7 +143,7 @@
       "category": "动态设计",
       "ok": true,
       "count": 6,
-      "latestPublishedAt": "2026-12-25T07:49:01+00:00"
+      "latestPublishedAt": "2026-12-27T06:35:35+00:00"
     },
     {
       "name": "Art of VFX",
@@ -307,7 +307,7 @@
       "category": "建筑设计",
       "ok": true,
       "count": 24,
-      "latestPublishedAt": "2026-12-26T17:00:00+00:00"
+      "latestPublishedAt": "2026-12-27T17:00:00+00:00"
     },
     {
       "name": "Wallpaper",
@@ -316,7 +316,7 @@
       "category": "工业设计",
       "ok": true,
       "count": 50,
-      "latestPublishedAt": "2026-12-26T16:00:00+00:00"
+      "latestPublishedAt": "2026-12-27T22:52:39+00:00"
     },
     {
       "name": "Its Nice That",
@@ -424,7 +424,7 @@
       "category": "视觉设计",
       "ok": true,
       "count": 36,
-      "latestPublishedAt": "2026-12-26T23:30:05+00:00"
+      "latestPublishedAt": "2026-12-27T23:30:04+00:00"
     },
     {
       "name": "Figma",
@@ -678,8 +678,8 @@
       "url": "https://www.gcores.com/rss",
       "category": "游戏设计",
       "ok": true,
-      "count": 11,
-      "latestPublishedAt": "2026-12-27T00:45:00+00:00"
+      "count": 15,
+      "latestPublishedAt": "2026-12-28T01:35:00+00:00"
     },
     {
       "name": "Black Forest Labs",
@@ -879,6 +879,2222 @@
   ],
   "articles": [
     {
+      "id": "2566e718a303c7f1",
+      "url": "https://www.gcores.com/articles/224041",
+      "title": "已停止开发的潜行动作游戏《面面俱盗》在GitHub公开源代码",
+      "summary": "发行商 Megabit 与开发商 OtherSide Entertainment 于近日将已停止开发的潜行动作游戏《面面俱盗》在 GitHub 公开源代码。双方表示，虽然游戏的开发已经结束，但不希望玩家能做的事也到此为止，因此决定把游戏的未来交给社区。 在许可协议允许的范围内，玩家可以自由使用、修改、分享和再分发《面面俱盗》的源代码。不过，由于团队移除了不允许再分发的第三方素材，开源版与市售版的部分内容有所不同。GitHub 仓库中也不包含虚幻引擎本体，想要自行编译游戏还需从 Epic Games 另行获取虚幻引擎5.5.4版。 《面面俱盗》于2026年5月登陆 Steam 和 Epic…",
+      "source": "Gcores",
+      "category": "游戏设计",
+      "image": "https://image.gcores.com/a4653724c98d6d8174304081ce5b2a91-800-374.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-28T01:35:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 56.9,
+      "images": [
+        {
+          "url": "https://image.gcores.com/a4653724c98d6d8174304081ce5b2a91-800-374.webp?x-oss-process=image/resize,limit_1,m_lfit,w_1600/quality,q_90"
+        },
+        {
+          "url": "https://image.gcores.com/6828f9873678cf72a7b41651826c3540-1600-900.jpg"
+        },
+        {
+          "url": "https://image.gcores.com/4bef39b585c3a246a3dd5c0b03090a06-1600-900.jpg"
+        },
+        {
+          "url": "https://image.gcores.com/dcf5e34ecf24e85236562fb4b15a8c6f-1600-900.jpg"
+        }
+      ],
+      "titleZh": "《面面俱盗》停止开发后公开源码，社区可接手修改",
+      "summaryZh": "发行商与开发团队公开了这款潜行动作游戏的源代码。许可范围内可以修改和再分发，但仓库不含虚幻引擎本体，也移除了不能再分发的第三方素材。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "发行商与开发团队公开了这款潜行动作游戏的源代码。许可范围内可以修改和再分发，但仓库不含虚幻引擎本体，也移除了不能再分发的第三方素材。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "研究潜行关卡时，可以先对照公开版与市售版的差异，避免把素材缺失造成的变化误判为原来的玩法设计。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 12.0,
+        "completeness": 9.9,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "dc47ae0a3021e02e",
+      "url": "https://www.gcores.com/articles/224053",
+      "title": "急诊医生团体呼吁R星在《GTA6》中禁止医院暴力行为",
+      "summary": "据 Dexerto 报道，美国急诊医师学会（ACEP）会长 Ryan Stanton 医生于日前代表38,000名会员致信 Rockstar 总裁 Sam Houser，呼吁将《GTA6》中的医院设为安全区，让玩家无法在院内攻击任何人。学会还希望 Rockstar 删除所有鼓励玩家在医院内施暴或攻击医护人员的任务。 Stanton 在信中表示，会员们对游戏中的急诊科场景感到「震惊和失望」。他写道：「对急诊医生和我们的医护团队来说，这不是游戏。」Stanton 指出，《GTA6》已经对玩家在部分场所的行为作出了限制。比如，游戏中就没有正常上课的中小学和大学。 美国急诊医师学会表示，会员们每天在工作中都要面对威胁和袭击。学会也呼吁 Rockstar…",
+      "source": "Gcores",
+      "category": "游戏设计",
+      "image": "https://image.gcores.com/5526e562b13cfc52cae3c4a870a7fe54-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-28T01:20:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 50.9,
+      "images": [
+        {
+          "url": "https://image.gcores.com/5526e562b13cfc52cae3c4a870a7fe54-1600-900.jpg?x-oss-process=image/resize,limit_1,m_lfit,w_1600/quality,q_90/format,webp"
+        },
+        {
+          "url": "https://image.gcores.com/f955f6154be96d7d0c8b9585c3eb9198-1600-900.jpg"
+        }
+      ],
+      "titleZh": "急诊医生团体呼吁把游戏中的医院设为安全区",
+      "summaryZh": "据机核转述，美国急诊医师学会致信《侠盗猎车手》第六部的开发商，希望限制院内攻击并移除鼓励伤害医护人员的任务。目前这是团体倡议，尚未确认游戏会采纳。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "据机核转述，美国急诊医师学会致信《侠盗猎车手》第六部的开发商，希望限制院内攻击并移除鼓励伤害医护人员的任务。目前这是团体倡议，尚未确认游戏会采纳。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "若同一动作在门外有效、进门后失效，关卡就需要让人看清边界，并在操作前说明规则变化。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 6.0,
+        "completeness": 9.9,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "8c1923073ce6a170",
+      "url": "https://www.gcores.com/articles/224079",
+      "title": "索尼更新PlayStation隐私政策，确认使用玩家个人信息训练AI",
+      "summary": "索尼互动娱乐于日前更新了 PlayStation 全球隐私政策，明确表示可能会使用用户的个人信息来“开发与训练人工智能和机器学习模型”。新版政策表示已于2026年9月29日生效，但索尼直到本月下旬才发送邮件通知玩家，中间隔了近3个月。 新版政策的服务部分写明，索尼会使用个人信息来运营服务，其中包括“开发、了解、改善与增强我们的服务与您的使用体验，以及开发与增强技术”。官方可能会使用个人信息开发与优化用户界面、游戏性能或新技术，包括开发与训练人工智能和机器学习模型。此次修订同时将以往分地区的隐私政策合并成了一份全球统一文件，仅在当地法律有要求时保留国别细则。…",
+      "source": "Gcores",
+      "category": "人工智能设计",
+      "image": "https://image.gcores.com/e1eeb43c66fe4a85d6c2d8e58a614a6d-2560-1440.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-28T01:10:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 53.8,
+      "images": [
+        {
+          "url": "https://image.gcores.com/e1eeb43c66fe4a85d6c2d8e58a614a6d-2560-1440.webp?x-oss-process=image/resize,limit_1,m_lfit,w_1600/quality,q_90"
+        },
+        {
+          "url": "https://image.gcores.com/5c0ea8523322963a390dd61b0003d4df-738-1043.png"
+        },
+        {
+          "url": "https://image.gcores.com/56d21f7094976f3208b70bd1aaf46bf9-1708-521.png"
+        }
+      ],
+      "titleZh": "索尼游戏平台隐私政策列出模型训练用途",
+      "summaryZh": "据机核整理，索尼互动娱乐更新的全球隐私政策提到，个人信息可能用于开发和训练人工智能及机器学习模型。报道区分了政策生效与邮件通知两个时间点。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "据机核整理，索尼互动娱乐更新的全球隐私政策提到，个人信息可能用于开发和训练人工智能及机器学习模型。报道区分了政策生效与邮件通知两个时间点。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "用户收到通知时，最需要看懂的是哪些用途发生变化、何时开始以及在哪里查看设置。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 9.0,
+        "completeness": 9.8,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "21712ec3f4132107",
+      "url": "https://www.gcores.com/articles/224073",
+      "title": "迎接AI热潮，V社试点全新开发者身份认证系统",
+      "summary": "多名正在等待 Steam 身份验证的开发者发文表示，V社已通知他们改用全新的试点系统完成验证。据悉，Steamworks 正在探索改用 Sumsub 的服务自动核验开发者身份。一名开发者称，自己提交申请后等了3个月，而收到通知后只用5分钟就通过了验证。 开发者要在 Steam 上发行游戏，必须先注册成为 Steamworks 合作伙伴并通过审核。除个人或企业基本资料、银行账户和税务信息外，开发者此前还需提交护照、驾照等身份证件的照片，以及本人手持证件的面部照片。这项审核过去通常需要几天到几周，但近期常有开发者在社交平台反映，提交申请一个多月后仍未通过。 随着AI热潮，Steam 的审核团队也面临压力。今年11月，Steam…",
+      "source": "Gcores",
+      "category": "用户体验设计",
+      "image": "https://image.gcores.com/1b3ce4be728956e4f72fae1301cf0881-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+      "publishedAt": "2026-12-28T00:45:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 50.8,
+      "images": [
+        {
+          "url": "https://image.gcores.com/1b3ce4be728956e4f72fae1301cf0881-1600-900.jpg?x-oss-process=image/resize,limit_1,m_lfit,w_1600/quality,q_90/format,webp"
+        },
+        {
+          "url": "https://image.gcores.com/b523005cd4c615be11b754c90ccab9a9-800-450.jpg"
+        }
+      ],
+      "titleZh": "部分游戏平台开发者改用自动身份核验试点",
+      "summaryZh": "多名等待审核的开发者称收到游戏平台通知，可改用第三方服务进行身份验证。一位开发者称新流程只用了五分钟，这项个人经历无法代表普遍耗时。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "多名等待审核的开发者称收到游戏平台通知，可改用第三方服务进行身份验证。一位开发者称新流程只用了五分钟，这项个人经历无法代表普遍耗时。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "对已经排队的人，切换流程前最重要的提示是原申请是否保留，以及验证失败后怎样继续办理。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 6.0,
+        "completeness": 9.8,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "2f0fe05f0d2df58a",
+      "url": "https://www.yankodesign.com/2026/12/27/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/",
+      "title": "Gorillaz Cassette Boombox Plays Tapes Without Giving Up Bluetooth",
+      "summary": "Gorillaz Cassette Boombox Plays Tapes Without Giving Up Bluetooth The trouble with a lot of music equipment is that it gets out of the way so well that there is almost nothing left",
+      "source": "Yanko Design",
+      "category": "工业设计",
+      "image": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg",
+      "publishedAt": "2026-12-27T23:30:04+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 62.3,
+      "images": [
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-09.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-010.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-011.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-03.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-04.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-01.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-02.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-05.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-07.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-06.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/gorillaz-cassette-boombox-plays-tapes-without-giving-up-bluetooth/blaster-08.jpg"
+        }
+      ],
+      "titleZh": "便携录音机把磁带与蓝牙放在同一台设备上",
+      "summaryZh": "这款以虚拟乐队街头霸王为主题的便携设备保留磁带播放机构，也支持蓝牙连接。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这款以虚拟乐队街头霸王为主题的便携设备保留磁带播放机构，也支持蓝牙连接。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "两种播放方式共用一组按键时，设备应让人一眼看出暂停键控制的是磁带机芯还是连接的手机。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.3,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "18278166d67559b7",
+      "url": "https://www.yankodesign.com/2026/12/27/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/",
+      "title": "The Ressence Type 10 watch looks like it was carved from a single piece of blue titanium",
+      "summary": "The Ressence Type 10 watch looks like it was carved from a single piece of blue titanium The Ressence TYPE 10 DN looks like it was poured into shape. Its dark-blue case flows into the strap, while the dial appears to",
+      "source": "Yanko Design",
+      "category": "工业设计",
+      "image": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_1.jpg",
+      "publishedAt": "2026-12-27T22:36:29+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 62.3,
+      "images": [
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_1.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_2.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_3.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_4.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_5.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_6.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_7.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/the-ressence-type-10-watch-looks-like-it-was-carved-from-a-single-piece-of-blue-titanium/ressence_type_10_dn_8.jpg"
+        }
+      ],
+      "titleZh": "深蓝钛金属腕表让表壳自然过渡到表带",
+      "summaryZh": "这款腕表用深蓝色表壳衔接同色表带，从正面看，两者仿佛由一整块蓝色钛金属塑成。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这款腕表用深蓝色表壳衔接同色表带，从正面看，两者仿佛由一整块蓝色钛金属塑成。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "从侧面看表耳和腕部弯曲处，能分辨造型上的连续感如何与佩戴需要的活动空间共存。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.3,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "76efca87f5fed1c7",
+      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites/",
+      "title": "architecture that asks us to bow: designing for ritual and restraint",
+      "summary": "through acts of bowing and kneeling, architects invite us to experience space with a heightened sense of",
+      "source": "designboom",
+      "category": "空间设计",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-01.jpg",
+      "publishedAt": "2026-12-27T21:35:53+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 71.4,
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-1800.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-01.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-02.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2025/04/diller-scofidio-renfro-dsrny-al-mujadilah-world-first-contemporary-women-mosque-doha-designboom-03.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-05.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-04.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-06a-1.jpg"
+        }
+      ],
+      "titleZh": "当建筑让人俯身，仪式从门槛开始",
+      "summaryZh": "文章从日本茶室、清真寺和祭坛等空间谈起，观察低头、鞠躬和跪坐如何改变人感受建筑的方式。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "文章从日本茶室、清真寺和祭坛等空间谈起，观察低头、鞠躬和跪坐如何改变人感受建筑的方式。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把站立和俯身时的视线画在同一张剖面图上，就能看见什么先被遮住，什么在姿势改变后才出现。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "2fd28140572ba2cb",
+      "url": "https://www.behance.net/gallery/260405323/BONBONMOT-Confectionery-Truffle-Packaging-Identity",
+      "title": "BONBONMOT ? Confectionery, Truffle & Packaging Identity",
+      "summary": "A theatrical brand world and packaging system for BONBONMOT?pairing lip-sync motion, sharp wordplay, and high-voltage color with truffle tins, die-cut boxes, Encore sets, bags, posters, and storefront",
+      "source": "Behance",
+      "category": "动态设计",
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/58fde1260405323.Y3JvcCwxNjE2LDEyNjQsMCww.jpg",
+      "publishedAt": "2026-12-27T19:30:06+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 47.6,
+      "images": [],
+      "titleZh": "巧克力品牌把对口型动画延伸到包装与橱窗",
+      "summaryZh": "这套松露巧克力品牌设计把对口型动效、文字游戏和高饱和色彩结合起来，应用于金属罐、模切纸盒、手提袋、海报与店面。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这套松露巧克力品牌设计把对口型动效、文字游戏和高饱和色彩结合起来，应用于金属罐、模切纸盒、手提袋、海报与店面。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把动画停在不同口型上，再看哪一帧最适合印在小罐盖上，是检验动效能否转成静态识别的好办法。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 3.0,
+        "completeness": 9.7,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "2d6a1701af21d87d",
+      "url": "https://www.yankodesign.com/2026/12/27/a-backyard-room-with-two-covered-patios-under-one-roof/",
+      "title": "A Backyard Room With Two Covered Patios Under One Roof",
+      "summary": "A Backyard Room With Two Covered Patios Under One Roof A backyard can look spacious until you try to fit in a dining table, lounge chairs, and a separate spot for work or hobbies.",
+      "source": "Yanko Design",
+      "category": "建筑设计",
+      "image": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-01.jpg",
+      "publishedAt": "2026-12-27T18:20:57+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 62.3,
+      "images": [
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-01.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-02.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-03.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-05.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-06.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/a-backyard-room-with-two-covered-patios-under-one-roof/lido-04.jpg"
+        }
+      ],
+      "titleZh": "后院小屋用一片屋顶连起两处露台",
+      "summaryZh": "这座后院建筑将一个房间与两处有顶露台置于同一片屋面下，为室内外活动留出不同位置。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这座后院建筑将一个房间与两处有顶露台置于同一片屋面下，为室内外活动留出不同位置。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "下雨时从一侧露台走到另一侧是否要穿过房间，会影响室内工作与室外交谈能否同时进行。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.3,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "ef1fdf8fd034e4d3",
+      "url": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+      "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
+      "summary": "Do you agree with our",
+      "source": "Creative Bloq",
+      "category": "动态设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/Y4pcDJw4mVDkKCjrSt2baN-1920-80.jpg",
+      "publishedAt": "2026-12-27T17:22:27+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 85.5,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Y4pcDJw4mVDkKCjrSt2baN-1920-80.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/dtr5JL1zkiM/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/E47SqSqTozY/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/a8RHqN93qfo/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/PypDSyIRRSs/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/-9s7LfoZ2FA/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/o8C3_DgvKPw/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/c51ND9Hdbw0/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/oAmCTknTA6I/maxresdefault.jpg"
+        },
+        {
+          "url": "https://img.youtube.com/vi/tNV4i3BqUGY/maxresdefault.jpg"
+        }
+      ],
+      "video": {
+        "provider": "youtube",
+        "id": "dtr5JL1zkiM",
+        "url": "https://www.youtube.com/embed/dtr5JL1zkiM",
+        "thumbnail": "https://i.ytimg.com/vi/dtr5JL1zkiM/hqdefault.jpg",
+        "title": "Wildwood – Official Trailer | Watch at Home & In Theatres Now",
+        "author": "LAIKA Studios",
+        "duration": 0,
+        "verifiedAt": "2026-12-28T02:01:01+00:00"
+      },
+      "extraVideos": [
+        {
+          "provider": "youtube",
+          "id": "E47SqSqTozY",
+          "url": "https://www.youtube.com/embed/E47SqSqTozY",
+          "thumbnail": "https://i.ytimg.com/vi/E47SqSqTozY/hqdefault.jpg",
+          "title": "Shaun the Sheep: The Beast of Mossy Bottom | Official Trailer 2",
+          "author": "Shaun the Sheep Official",
+          "duration": 0,
+          "verifiedAt": "2026-12-28T02:01:01+00:00"
+        }
+      ],
+      "videoGallery": [
+        "https://i.ytimg.com/vi/dtr5JL1zkiM/hqdefault.jpg",
+        "https://i.ytimg.com/vi/E47SqSqTozY/hqdefault.jpg"
+      ],
+      "titleZh": "从皮克斯到莱卡，年度动画长片回顾关注原创作品的出路",
+      "summaryZh": "这份动画长片回顾把院线系列电影和流媒体原创作品放在一起，作者认为观众在流媒体上更愿意尝试陌生故事。",
+      "reading": {
+        "basis": "article",
+        "sections": [
+          {
+            "heading": "原文整理",
+            "paragraphs": [
+              "这份动画长片回顾把院线系列电影和流媒体原创作品放在一起，作者认为观众在流媒体上更愿意尝试陌生故事。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "比较不同作品开场时，可以留意观众在没有前作记忆的情况下，如何从动作和环境读懂角色关系。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 25.0,
+        "completeness": 16.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "e849b3af5bd3a071",
+      "url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
+      "title": "Rost House / Cedrus Studio",
+      "summary": "Rising quietly from the foothills of the Alborz Mountains, Rost House transforms a view-constrained suburban plot into an inward-looking sanctuary by turning the sky into its primary landscape and drawing natural light deep into domestic",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6b2b/eecc/70ad/ec54/dd7e/fbe3/medium_jpg/rost-house-cedrus-studio_27.jpg?1798041303",
+      "publishedAt": "2026-12-27T17:00:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 71.4,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d0/thumb_jpg/06.jpg?1798036765"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2a/3184/a500/0113/a6cc/thumb_jpg/02.jpg?1798036147"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2a/3184/a500/0113/a6cd/thumb_jpg/03.jpg?1798036711"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d1/thumb_jpg/07.jpg?1798036059"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/eecc/70ad/ec54/dd7e/fbe3/medium_jpg/rost-house-cedrus-studio_27.jpg?1798041303"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d3/medium_jpg/10.jpg?1798036728"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d4/medium_jpg/11.jpg?1798036157"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d5/medium_jpg/13.jpg?1798036711"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d8/medium_jpg/17.jpg?1798036254"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6db/medium_jpg/20.jpg?1798036821"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6dc/medium_jpg/21.jpg?1798036912"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6dd/medium_jpg/22.jpg?1798036877"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6e0/medium_jpg/26.jpg?1798037100"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6e1/medium_jpg/28.jpg?1798036974"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e4/medium_jpg/31.jpg?1798037195"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d9/medium_jpg/18.jpg?1798036904"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6de/medium_jpg/24.jpg?1798037004"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e6/medium_jpg/36.jpg?1798037069"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e7/medium_jpg/38.jpg?1798036987"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e8/medium_jpg/40.jpg?1798037083"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d6/medium_jpg/15.jpg?1798036890"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d7/medium_jpg/16.jpg?1798036807"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e3/medium_jpg/30.jpg?1798037070"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2b/3184/a500/0113/a6d2/medium_jpg/08.jpg?1798036215"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2a/3184/a500/0113/a6ce/medium_jpg/04.jpg?1798036780"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2a/3184/a500/0113/a6cb/medium_jpg/01.jpg?1798036112"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2a/3184/a500/0113/a6cf/medium_jpg/05.jpg?1798036767"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6ee/medium_jpg/Site_Plan.jpg?1798041620"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6f3/medium_jpg/Plan1.jpg?1798041622"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6ea/medium_jpg/Plan2.jpg?1798041710"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6ef/medium_jpg/Section_A-A.jpg?1798041870"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6f0/medium_jpg/Section_B-B.jpg?1798041667"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6f1/medium_jpg/Section_C-C.jpg?1798041754"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6ed/medium_jpg/Isometric_Plan.jpg?1798041815"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/da2c/3184/a500/0113/a6e9/medium_jpg/Diagram.jpg?1798041824"
+        }
+      ],
+      "titleZh": "厄尔布尔士山脚的住宅把天空当作主要景观",
+      "summaryZh": "罗斯特住宅所在的郊区地块向外视野有限，设计团队转而把视线引向天空，让自然光深入住宅内部。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "罗斯特住宅所在的郊区地块向外视野有限，设计团队转而把视线引向天空，让自然光深入住宅内部。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "从房间深处坐下看，能否看见一片天空和能否得到足够亮度是两个问题，需要分别检查。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "386679160b23842d",
+      "url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+      "title": "Aleph House / Estudio Galera",
+      "summary": "Aleph House is situated on a plot of land at the entrance to the golf course in Cariló . This lot is the first in a block bordering the course. The irregularly shaped plot is surrounded by three streets facing a parking area that transforms the wooded area into an urban environment during the summer. In contrast, the minimal…",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5a/medium_jpg/Diego_Medina_-_07.jpg?1798059449",
+      "publishedAt": "2026-12-27T16:00:00+00:00",
+      "date": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "score": 71.4,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/359f/3184/a500/0113/ab59/thumb_jpg/Diego_Medina_-_04.jpg?1798059443"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab60/thumb_jpg/Diego_Medina_-_14.jpg?1798059552"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab61/thumb_jpg/Diego_Medina_-_16.jpg?1798059449"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5f/thumb_jpg/Diego_Medina_-_13.jpg?1798059518"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5a/medium_jpg/Diego_Medina_-_07.jpg?1798059449"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/359f/3184/a500/0113/ab56/medium_jpg/Diego_Medina_-_02.jpg?1798059443"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/359f/3184/a500/0113/ab58/medium_jpg/Diego_Medina_-_03.jpg?1798059441"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5b/medium_jpg/Diego_Medina_-_08.jpg?1798059467"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5c/medium_jpg/Diego_Medina_-_09.jpg?1798059480"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5d/medium_jpg/Diego_Medina_-_10.jpg?1798059484"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5e/medium_jpg/Diego_Medina_-_11.jpg?1798059516"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab62/medium_jpg/Diego_Medina_-_17.jpg?1798059559"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab63/medium_jpg/Diego_Medina_-_18.jpg?1798059442"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab64/medium_jpg/Diego_Medina_-_24.jpg?1798059458"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab65/medium_jpg/Diego_Medina_-_30.jpg?1798059581"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab67/medium_jpg/Diego_Medina_-_32.jpg?1798059458"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab68/medium_jpg/Diego_Medina_-_33.jpg?1798059495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab69/medium_jpg/Diego_Medina_-_35.jpg?1798059458"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab72/medium_jpg/08-A.A_SECTION.jpg?1798059498"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab71/medium_jpg/04-FRONT_ELEVATION.jpg?1798059478"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab6e/medium_jpg/00-CONTEXT_PLAN.jpg?1798059513"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab6f/medium_jpg/01-GROUND_FLOOR.jpg?1798059443"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab70/medium_jpg/02-FIRST_FLOOR.jpg?1798059460"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab73/medium_jpg/09-B.B_SECTION.jpg?1798059672"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2c/35a1/3184/a500/0113/ab74/medium_jpg/10-AXONOMETRIC.jpg?1798059444"
+        }
+      ],
+      "titleZh": "三面临街的不规则用地怎样安放一座林间住宅",
+      "summaryZh": "阿莱夫住宅位于卡里洛高尔夫球场入口，地块形状不规则，三边临街，附近还有停车区。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "阿莱夫住宅位于卡里洛高尔夫球场入口，地块形状不规则，三边临街，附近还有停车区。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "先把停车者的视线和家人常用的户外位置标出来，就能判断哪些方向需要遮挡，哪些可以继续向树林敞开。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "b924cdcdbf258105",
+      "url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos",
+      "title": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
+      "summary": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine cellars. Today, 8 Marvila has become a place where art, culture, commerce, bars, and restaurants converge, offering a true cultural haven for both residents…",
+      "source": "ArchDaily",
+      "category": "空间设计",
+      "image": "https://images.adsttc.com/media/images/674c/b891/5cc5/4b01/7a40/7f15/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_7.jpg?1733081284",
+      "publishedAt": "2026-12-27T15:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.5,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b890/5cc5/4b01/7a40/7f14/thumb_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_6.jpg?1733081301"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b890/a36f/6233/c0a6/ed97/thumb_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_14.jpg?1733081257"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b890/a36f/6233/c0a6/ed98/thumb_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_5.jpg?1733081272"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b890/5cc5/4b01/7a40/7f13/thumb_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_4.jpg?1733081261"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b891/5cc5/4b01/7a40/7f15/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_7.jpg?1733081284"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b88f/5cc5/4b01/7a40/7f12/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_13.jpg?1733081246"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b892/5cc5/4b01/7a40/7f16/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_2.jpg?1733081268"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b891/a36f/6233/c0a6/ed99/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_3.jpg?1733081270"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b892/a36f/6233/c0a6/ed9a/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_1.jpg?1733081298"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b894/5cc5/4b01/7a40/7f17/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_11.jpg?1733081274"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b892/c724/b001/870c/3906/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_8.jpg?1733081256"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b88f/c724/b001/870c/3905/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_10.jpg?1733081260"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b893/a36f/6233/c0a6/ed9b/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_12.jpg?1733081286"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b892/c724/b001/870c/3907/medium_jpg/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_9.jpg?1733081332"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b89a/a36f/6233/c0a6/ed9c/medium_jpg/first-floor-bw-3.jpg?1733081274"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b89a/5cc5/4b01/7a40/7f19/medium_jpg/second-floor-4.jpg?1733081258"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b89a/5cc5/4b01/7a40/7f1a/medium_jpg/section-5.jpg?1733081257"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b89a/c724/b001/870c/3908/medium_jpg/stairs-detail-6.jpg?1733081259"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/674c/b89a/5cc5/4b01/7a40/7f18/medium_jpg/drawing-1.jpg?1733081256"
+        }
+      ],
+      "titleZh": "里斯本旧酒窖里的咖啡馆与概念店",
+      "summaryZh": "设计团队在里斯本马尔维拉的旧酒窖中安排咖啡与零售空间，所在街区如今聚集了艺术、文化和商业活动。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "设计团队在里斯本马尔维拉的旧酒窖中安排咖啡与零售空间，所在街区如今聚集了艺术、文化和商业活动。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "点单者习惯直奔柜台，逛店者却会走走停停。两条路线第一次相交的位置值得在平面图上仔细看。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "b10fccac66fff28c",
+      "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e",
+      "title": "The danger of delegating UX research synthesis to AI",
+      "summary": "Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions. A coherent synthesis can conceal the complexity of the evidence from which it was constructed. (Photo: AI-generated illustration) As a UX practitioner, I have seen the gains in research…",
+      "source": "UX Collective",
+      "category": "用户体验设计",
+      "image": "https://cdn-images-1.medium.com/max/1024/1*YlwIT__WZHVHQKpSlVyN6A.jpeg",
+      "publishedAt": "2026-12-27T14:03:39+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 42.8,
+      "titleZh": "人工智能摘要句句属实，为什么仍会误导用户研究",
+      "summaryZh": "作者指出，自动整理出来的研究结论即使没有明显事实错误，也可能用连贯的叙述掩盖原始证据的复杂性，让产品团队难以追溯推理过程。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "作者指出，自动整理出来的研究结论即使没有明显事实错误，也可能用连贯的叙述掩盖原始证据的复杂性，让产品团队难以追溯推理过程。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "评审时可给每条核心结论配上一段支持材料和一个反例，让团队先讨论适用范围，再决定是否改版。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 3.0,
+        "completeness": 9.8,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "ecd64e332f07c522",
+      "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+      "title": "2026 was the year AI finally became a PR disaster for brands",
+      "summary": "No wonder brands are moving back towards human",
+      "source": "Creative Bloq",
+      "category": "人工智能设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/iSgoZHTXNgCHYc35SdKi2X-1920-80.jpg",
+      "publishedAt": "2026-12-27T13:47:11+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 67.7,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/iSgoZHTXNgCHYc35SdKi2X-800-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Jz2zuC5HBaXS5XBH9ARXzk-1200-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/mYFWvawAqL7XrgA7gFi6DY-1200-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/MsG6Q5TeTwQb8GmftvCAtU-1200-80.jpg"
+        }
+      ],
+      "titleZh": "品牌如何面对生成式广告引发的质疑",
+      "summaryZh": "作者回顾可口可乐的节日广告、服装品牌的数字模特和三星的手机广告，观察品牌公开强调生成技术时遭遇的反响。",
+      "reading": {
+        "basis": "article",
+        "sections": [
+          {
+            "heading": "原文整理",
+            "paragraphs": [
+              "作者回顾可口可乐的节日广告、服装品牌的数字模特和三星的手机广告，观察品牌公开强调生成技术时遭遇的反响。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "如果广告承诺展示设备实拍能力，最好把设备拍摄和后期生成的部分分别说明，让观众知道该依据哪一段判断效果。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 12.0,
+        "completeness": 16.7,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "a38f2989be517aa8",
+      "url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados",
+      "title": "Itaara da Serra Houses / Pablo Patriota Arquitetos Associados",
+      "summary": "The starting point for Itaara da Serra was a request from a friend to visit a piece of land in Serra Negra, a rural area of Bezerros - PE. The lot had been abandoned for years, with vegetation so high that it made inspection impossible. After a few weeks of cleaning - without deforestation - the architect and his visiting…",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/8410/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__15__copiar.jpg?1765300050",
+      "publishedAt": "2026-12-27T13:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.6,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8423/thumb_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__7__copiar.jpg?1765300182"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841b/thumb_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__52__copiar.jpg?1765300066"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841c/thumb_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__54__copiar.jpg?1765300102"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8419/thumb_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__45__copiar.jpg?1765300124"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/8410/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__15__copiar.jpg?1765300050"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8424/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__8_.jpg?1765300200"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/840e/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__11__copiar.jpg?1765300037"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8422/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__5__copiar.jpg?1765300156"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5731/e123/2a00/01c3/8416/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__39__copiar.jpg?1765300060"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841e/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__1_.jpg?1765300121"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841f/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__2__copiar.jpg?1765300138"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8420/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__3__copiar.jpg?1765300095"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841a/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__51__copiar.jpg?1765300071"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5731/e123/2a00/01c3/8415/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__32__copiar.jpg?1765300073"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5731/e123/2a00/01c3/8417/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__40__copiar.jpg?1765300091"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5731/e123/2a00/01c3/8418/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__42__copiar.jpg?1765300105"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/841d/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__57__copiar.jpg?1765300106"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/840f/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__14__copiar.jpg?1765300054"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5730/e123/2a00/01c3/8411/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__16__copiar.jpg?1765300054"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8421/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_AL__4__copiar.jpg?1765300152"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5730/e123/2a00/01c3/8414/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__26__copiar.jpg?1765300067"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5730/e123/2a00/01c3/8413/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__25__copiar.jpg?1765300068"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/840c/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__22__copiar.jpg?1765300036"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5730/e123/2a00/01c3/8412/medium_jpg/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__18__copiar.jpg?1765300044"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8425/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Planta_de_piso_-_T_rreo_-_Anteprojeto.jpg?1765300136"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8427/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Planta_de_piso_-_Coberta.jpg?1765300071"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8429/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Corte_-_B.jpg?1765300161"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/842a/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Corte_-_C.jpg?1765300079"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/842b/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Eleva__o_-_Leste.jpg?1765300120"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/842c/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Eleva__o_-_Norte.jpg?1765300128"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/842d/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Eleva__o_-_Oeste.jpg?1765300091"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8426/medium_jpg/PQUE-002-PE-PLANTA_BAIXA_-_Eleva__o_-_Sul.jpg?1765300104"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6938/5732/e123/2a00/01c3/8428/medium_jpg/PQUE-002-PE-CADERNO_DE_DETALHAMENTO-R02.jpg?1765300174"
+        }
+      ],
+      "titleZh": "山地住宅设计从重新看清荒置地块开始",
+      "summaryZh": "巴西贝泽罗斯乡间的一块土地闲置多年，植被一度高到无法完成现场勘察。建筑师从这次受邀踏勘讲起，回顾住宅组团的设计起点。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "巴西贝泽罗斯乡间的一块土地闲置多年，植被一度高到无法完成现场勘察。建筑师从这次受邀踏勘讲起，回顾住宅组团的设计起点。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "勘察前后分别记录能看见的坡度、树木和通路，可以辨认哪些布局决定依赖现场信息。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.6,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "b8913ce8ebc14693",
+      "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+      "title": "Glass bricks filter daylight into London house extension by THISS Studio",
+      "summary": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and his",
+      "source": "Dezeen",
+      "category": "空间设计",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "publishedAt": "2026-12-27T11:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 51.5,
+      "titleZh": "伦敦排屋用玻璃砖为厨师的餐厨空间引光",
+      "summaryZh": "伦敦东部一栋维多利亚时期的排屋经过扩建，设计团队用玻璃砖立面把日光引进职业厨师使用的厨房和用餐区。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "伦敦东部一栋维多利亚时期的排屋经过扩建，设计团队用玻璃砖立面把日光引进职业厨师使用的厨房和用餐区。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "切配台需要看清刀下的细节，餐桌更在意眼睛是否舒适，可分别在两个高度观察光线变化。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 3.0,
+        "completeness": 9.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "46b014743c4d6cbb",
+      "url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+      "title": "Wass House / Studio MM Architect",
+      "summary": "Set in a sloping meadow surrounded by dense forest in Accord , New York, Wass House is a modern renovation that transforms an existing gabled house into a multi-volume home with a courtyard and pool. Designed for a creative couple working in art and fashion, the project fulfills their vision of hosting children and future…",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/medium_jpg/Galli_Accord_NY-177.jpg?1766064668",
+      "publishedAt": "2026-12-27T11:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.5,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb1f/thumb_jpg/Galli_Accord_NY-324.jpg?1766063917"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb1c/thumb_jpg/Galli_Accord_NY-310.jpg?1766064064"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb29/thumb_jpg/Galli_Accord_NY-578.jpg?1766064258"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff00/9d4e/bd00/013b/bb12/thumb_jpg/Galli_Accord_NY-120.jpg?1766063950"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/medium_jpg/Galli_Accord_NY-177.jpg?1766064668"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb1d/medium_jpg/Galli_Accord_NY-321.jpg?1766064526"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff02/9d4e/bd00/013b/bb18/medium_jpg/Galli_Accord_NY-169.jpg?1766064061"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb1a/medium_jpg/Galli_Accord_NY-253.jpg?1766063953"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb1b/medium_jpg/Galli_Accord_NY-275.jpg?1766064073"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb28/medium_jpg/Galli_Accord_NY-556.jpg?1766064127"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff01/9d4e/bd00/013b/bb15/medium_jpg/Galli_Accord_NY-109.jpg?1766063968"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff01/9d4e/bd00/013b/bb16/medium_jpg/Galli_Accord_NY-130.jpg?1766064560"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2b/medium_jpg/Galli_Accord_NY-600.jpg?1766064331"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff00/9d4e/bd00/013b/bb13/medium_jpg/Galli_Accord_NY-034.jpg?1766064566"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb23/medium_jpg/Galli_Accord_NY-399.jpg?1766064136"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2f/medium_jpg/Galli_Accord_NY-635.jpg?1766064127"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2c/medium_jpg/Galli_Accord_NY-605.jpg?1766064041"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff01/9d4e/bd00/013b/bb14/medium_jpg/Galli_Accord_NY-054.jpg?1766063956"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2d/medium_jpg/Galli_Accord_NY-626.jpg?1766064431"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2a/medium_jpg/Galli_Accord_NY-595.jpg?1766064775"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb2e/medium_jpg/Galli_Accord_NY-612.jpg?1766064430"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb24/medium_jpg/Galli_Accord_NY-454.jpg?1766064338"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb25/medium_jpg/Galli_Accord_NY-476.jpg?1766064694"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb26/medium_jpg/Galli_Accord_NY-512.jpg?1766064002"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb22/medium_jpg/Galli_Accord_NY-391.jpg?1766064252"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb21/medium_jpg/Galli_Accord_NY-376.jpg?1766064760"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb20/medium_jpg/Galli_Accord_NY-371.jpg?1766064174"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb27/medium_jpg/Galli_Accord_NY-745.jpg?1766064028"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff02/9d4e/bd00/013b/bb17/medium_jpg/Galli_Accord_NY-155.jpg?1766063960"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb1e/medium_jpg/Galli_Accord_NY-323.jpg?1766063926"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb30/medium_jpg/Wass_House_Floor_Plan.jpg?1766064137"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6943/ff04/9d4e/bd00/013b/bb31/medium_jpg/Wass_House_Second_Floor.jpg?1766064147"
+        }
+      ],
+      "titleZh": "纽约州山坡旧屋扩成围绕庭院与泳池的住宅",
+      "summaryZh": "瓦斯住宅坐落在密林包围的坡地草甸上。建筑师以原有双坡屋顶住宅为基础，将其改成由多个体量组成的家，并加入庭院和泳池。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "瓦斯住宅坐落在密林包围的坡地草甸上。建筑师以原有双坡屋顶住宅为基础，将其改成由多个体量组成的家，并加入庭院和泳池。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "从每个体量的入口回望旧屋，能判断原有建筑在扩建后是否仍是辨认方向的中心。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.6,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "f66303db09ce1b8a",
+      "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+      "title": "The top 10 Chinese buildings of 2026",
+      "summary": "China editor Christina Yao selects the best Chinese architecture projects of",
+      "source": "Dezeen",
+      "category": "建筑设计",
+      "image": "https://static-2026.dezeen.com/uploads/2026/05/buro-ziyu-zhuang-prairie-ark-nomads-beacon-tower-china_dezeen_2364_col_18_square-852x852.jpg",
+      "publishedAt": "2026-12-27T10:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 51.5,
+      "titleZh": "中国建筑年度十选呈现编辑的观察视角",
+      "summaryZh": "建筑媒体中国区编辑从本年度中国建筑项目中选出十个案例，组成年度专题。这份名单反映编辑选择。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "建筑媒体中国区编辑从本年度中国建筑项目中选出十个案例，组成年度专题。这份名单反映编辑选择。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "可以先按建筑服务的人群重新排列这些案例，再比较设计者怎样处理公共入口和日常使用之间的关系。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 3.0,
+        "completeness": 9.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "ecb9bbfd0dd26ccb",
+      "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+      "title": "Cohouse BoGard / Groep 3",
+      "summary": "Cohouse BoGard brings a contemporary way of living to the outskirts of the city: small-scale cohousing where privacy and a sense of community reinforce one another, with the open nature reserve of the Wulgenbroeken right on the",
+      "source": "ArchDaily",
+      "category": "空间设计",
+      "image": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/medium_jpg/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+      "publishedAt": "2026-12-27T10:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.5,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9176/1c13/4b00/01b8/77c9/thumb_jpg/Groep3__Bogard-Klaas_Verdru-1.jpg?1796313492"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9177/1c13/4b00/01b8/77d0/thumb_jpg/Groep3__Bogard-Klaas_Verdru-11.jpg?1796313494"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9177/1c13/4b00/01b8/77d1/thumb_jpg/Groep3__Bogard-Klaas_Verdru-12.jpg?1796313499"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d2/thumb_jpg/Groep3__Bogard-Klaas_Verdru-18.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/medium_jpg/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d5/medium_jpg/Groep3__Bogard-Klaas_Verdru-34.jpg?1796313524"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9176/1c13/4b00/01b8/77cb/medium_jpg/Groep3__Bogard-Klaas_Verdru-2.jpg?1796313493"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9176/1c13/4b00/01b8/77cc/medium_jpg/Groep3__Bogard-Klaas_Verdru-3.jpg?1796313493"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d4/medium_jpg/Groep3__Bogard-Klaas_Verdru-30.jpg?1796313487"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d6/medium_jpg/Groep3__Bogard-Klaas_Verdru-35.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d7/medium_jpg/Groep3__Bogard-Klaas_Verdru-39.jpg?1796313496"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9177/1c13/4b00/01b8/77cd/medium_jpg/Groep3__Bogard-Klaas_Verdru-4.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d8/medium_jpg/Groep3__Bogard-Klaas_Verdru-41.jpg?1796313494"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d9/medium_jpg/Groep3__Bogard-Klaas_Verdru-46.jpg?1796313496"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77da/medium_jpg/Groep3__Bogard-Klaas_Verdru-47.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77db/medium_jpg/Groep3__Bogard-Klaas_Verdru-48.jpg?1796313524"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77dc/medium_jpg/Groep3__Bogard-Klaas_Verdru-49.jpg?1796313496"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77dd/medium_jpg/Groep3__Bogard-Klaas_Verdru-52.jpg?1796313497"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77de/medium_jpg/Groep3__Bogard-Klaas_Verdru-55.jpg?1796313496"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77df/medium_jpg/Groep3__Bogard-Klaas_Verdru-60.jpg?1796313508"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9177/1c13/4b00/01b8/77ce/medium_jpg/Groep3__Bogard-Klaas_Verdru-7.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9177/1c13/4b00/01b8/77cf/medium_jpg/Groep3__Bogard-Klaas_Verdru-8.jpg?1796313495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77e0/medium_jpg/Groep3_Siteplan_Bogard_1-1000.jpg?1796313476"
+        }
+      ],
+      "titleZh": "自然保护区旁的小型共居社区怎样兼顾独处",
+      "summaryZh": "这处城郊共居项目靠近开阔的自然保护区，团队以小规模住户共享生活为前提，同时考虑每户需要的私密性。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这处城郊共居项目靠近开阔的自然保护区，团队以小规模住户共享生活为前提，同时考虑每户需要的私密性。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "从自家门口走到户外时能否选择绕开聚会区，能说明住户在多大程度上可以自主决定何时社交。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "6ed58be390331f35",
+      "url": "https://www.wallpaper.com/fashion-beauty/petra-fagerstrom-rising-style-stars-2027",
+      "title": "Wallpaper’s rising style stars of 2027: Petra Fagerström combines rare technical know-how with a whiff of Scandi darkness",
+      "summary": "Taken from the January issue of Wallpaper*, we select the rising fashion stars of 2027. Next, Petra Fagerström, whose ambitious approach to fabrication is always a means to tell a",
+      "source": "Wallpaper",
+      "category": "视觉设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/LF8mwiNwJ9sKzWFthRqqFY-1920-80.jpg",
+      "publishedAt": "2026-12-27T08:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 54.4,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/w5n8gEXJ9nUjWGKoHBqDzk-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/wAjTxTfGbDxxNeZVoE4Rxk-1920-80.jpg"
+        }
+      ],
+      "titleZh": "服装设计师用面料制作讲述人物故事",
+      "summaryZh": "时尚杂志在新锐设计师专题中介绍佩特拉·法格斯特伦，关注她如何让复杂的面料制作服务于叙事。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "时尚杂志在新锐设计师专题中介绍佩特拉·法格斯特伦，关注她如何让复杂的面料制作服务于叙事。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把服装静置和穿着行走时的照片并排看，能找出哪些纹理必须依靠身体动作才会显现。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 6.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "05d27074b0061b02",
+      "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
+      "title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
+      "summary": "By defining health as a state of physical, mental, and social well-being , rather than merely the absence of disease, the World Health Organization establishes an understanding of health that extends beyond the scope of medical care. This perspective also broadens our understanding of architecture's role in promoting health.…",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
+      "publishedAt": "2026-12-27T07:30:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-23",
+      "score": 71.2,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/82e9/af8e/cd01/8aa2/1d97/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_16.jpg?1797030641"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8049/1c72/c96d/fef3/c865/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_8.jpg?1797029970"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8043/1c72/c96d/fef3/c861/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_7.jpg?1797029963"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8044/1c72/c96d/fef3/c862/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_4.jpg?1797029964"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8049/af8e/cd01/8aa2/1d94/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_1.jpg?1797029970"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/815a/1c72/c96d/fef3/c868/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_10.jpg?1797030240"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/828e/1c72/c96d/fef3/c86e/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_12.jpg?1797030554"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/828e/af8e/cd01/8aa2/1d96/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_13.jpg?1797030548"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/828e/1c72/c96d/fef3/c86d/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_14.jpg?1797030548"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/828f/1c72/c96d/fef3/c86f/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_15.jpg?1797030554"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/804a/1c72/c96d/fef3/c866/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_2.jpg?1797029970"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8043/af8e/cd01/8aa2/1d92/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_3.jpg?1797029964"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8049/1c72/c96d/fef3/c864/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_5.jpg?1797029969"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8049/af8e/cd01/8aa2/1d93/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_6.jpg?1797029969"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/8048/1c72/c96d/fef3/c863/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_9.jpg?1797029969"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/836f/af8e/cd01/8aa2/1d9f/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_17.jpg?1797030775"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b1c/83da/af8e/cd01/8aa2/1da6/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_18.jpg?1797030881"
+        }
+      ],
+      "titleZh": "医院之外，建筑如何支持社区健康",
+      "summaryZh": "文章把身体、心理和社会交往放在一起讨论，拓展了医疗建筑之外的空间议题。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "文章把身体、心理和社会交往放在一起讨论，拓展了医疗建筑之外的空间议题。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "社区里有没有适合停下休息和自然交谈的位置，是可以通过实地步行检查的具体问题。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 20.0,
+        "media": 18.0,
+        "completeness": 9.2,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "27c67b9f9d54b148",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+      "summary": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese",
+      "source": "designboom",
+      "category": "空间设计",
+      "image": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
+      "publishedAt": "2026-12-27T07:15:02+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 73.4,
+      "images": [
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-1800-1.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-1-6afb2397d13c6.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-2-6afb2397d1447.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-3-6afb2397d14b6.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-4-6afb2397d1515.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-1800-2.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-10-6afb2397d1712.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-5-6afb2397d1574.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-12-6afb2397d17bf.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-8.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-9.jpg"
+        },
+        {
+          "url": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-10.jpg"
+        }
+      ],
+      "video": {
+        "provider": "youtube",
+        "id": "SDjZHk0ds-I",
+        "url": "https://www.youtube.com/embed/SDjZHk0ds-I",
+        "thumbnail": "https://i.ytimg.com/vi/SDjZHk0ds-I/hqdefault.jpg",
+        "title": "Izakaya Yokozuna - Faust Arquitetos",
+        "author": "Faust Arquitetos",
+        "duration": 0,
+        "verifiedAt": "2026-12-28T02:01:01+00:00"
+      },
+      "videoGallery": [
+        "https://i.ytimg.com/vi/SDjZHk0ds-I/hqdefault.jpg"
+      ],
+      "titleZh": "居酒屋用层叠陶瓦与织物转译武士服饰",
+      "summaryZh": "这家当代日式居酒屋从传统武士服饰取材，将重叠的陶制屋瓦、织物和外露木构接头组合进室内。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "这家当代日式居酒屋从传统武士服饰取材，将重叠的陶制屋瓦、织物和外露木构接头组合进室内。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "坐下后近看瓦片的搭接，再退到入口看整面墙，能分辨细部纹理怎样形成更大尺度的节奏。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 25.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "6451f6da74fe7301",
+      "url": "https://www.wallpaper.com/art/photography/revisit-the-top-ten-photography-stories-of-the-year",
+      "title": "Revisit the top ten photography stories of the year",
+      "summary": "From cowboys to photo manipulation and a domestic perversity, here are our favourite photography moments of the",
+      "source": "Wallpaper",
+      "category": "视觉设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/gL38sfdDtpYtSFJAsbxkRQ-1920-80.jpg",
+      "publishedAt": "2026-12-27T07:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.3,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/3LVDzjTURLiskWhZ5Kfi9K-1575-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/X3DngHXmQ7qhff4tXWFE7j-1917-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/FDWLm4oTc278So3NUJoGWZ-736-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/JgtU9JpCthWvhMVkPRQPnQ-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/uqbZHn5rGrqApjL6u2ZkhK-1413-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/BRUHCBDrH7Mr74FQuE3e3W-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ix4pbzCfHZkZMrZrcbr28e-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/dRUuQehXeYzXJQc5bsot3g-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/W5jyrPvLi6Rg6vxmMKy3fK-1920-80.png"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/yHu9kNxAFCq26SFymMJszQ-1920-80.png"
+        }
+      ],
+      "titleZh": "年度摄影十选从牛仔肖像谈到影像操控",
+      "summaryZh": "摄影年度回顾汇集十组报道，涉及牛仔题材、图像加工和带有怪诞气息的家庭场景。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "摄影年度回顾汇集十组报道，涉及牛仔题材、图像加工和带有怪诞气息的家庭场景。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "先看照片再读说明，可以找出哪些判断来自画面，哪些依赖摄影师对拍摄和处理过程的交代。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.3,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "dd19104dacd94b5f",
+      "url": "https://www.stashmedia.tv/best-of-stash-2026-advertising-2/",
+      "title": "Best of Stash 2026: Advertising!",
+      "summary": "Curating exceptional design and animation work from the flood of commercial advertising is a chore but ultimately worthwhile because hidden in all the mediocrity you will find true innovation and remarkable craft.",
+      "source": "Stash",
+      "category": "动态设计",
+      "image": "https://i.vimeocdn.com/video/2239878756-b76849e1c9d026c5656bce99607324b34c1759f1117fdff7cba0564413501241-d_1280?region=us",
+      "publishedAt": "2026-12-27T06:35:35+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 58.5,
+      "images": [],
+      "video": {
+        "provider": "vimeo",
+        "id": "1244881299",
+        "url": "https://player.vimeo.com/video/1244881299",
+        "thumbnail": "https://i.vimeocdn.com/video/2239878756-b76849e1c9d026c5656bce99607324b34c1759f1117fdff7cba0564413501241-d_1280?region=us",
+        "title": "180_04BLINKINK_APPLE",
+        "author": "STASH",
+        "duration": 43,
+        "verifiedAt": "2026-12-28T02:01:01+00:00"
+      },
+      "extraVideos": [
+        {
+          "provider": "vimeo",
+          "id": "1244916738",
+          "url": "https://player.vimeo.com/video/1244916738",
+          "thumbnail": "https://i.vimeocdn.com/video/2239878222-a7e7ccfba4c0ab014e2385d064fccdbade1fb0a305b1ceb23d18508ebdb267e5-d_1280?region=us",
+          "title": "180_03OPITCAL ARTS_DYSON",
+          "author": "STASH",
+          "duration": 40,
+          "verifiedAt": "2026-12-28T02:01:01+00:00"
+        }
+      ],
+      "videoGallery": [
+        "https://i.vimeocdn.com/video/2239878756-b76849e1c9d026c5656bce99607324b34c1759f1117fdff7cba0564413501241-d_1280?region=us",
+        "https://i.vimeocdn.com/video/2239878222-a7e7ccfba4c0ab014e2385d064fccdbade1fb0a305b1ceb23d18508ebdb267e5-d_1280?region=us"
+      ],
+      "titleZh": "年度广告动画回顾关注商业短片中的制作手艺",
+      "summaryZh": "动态设计媒体从本年度商业广告中挑选设计与动画项目，把创意尝试和制作工艺作为观察重点。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "动态设计媒体从本年度商业广告中挑选设计与动画项目，把创意尝试和制作工艺作为观察重点。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "关掉声音重看开头几秒，记录商品第一次出现和动作第一次停顿的时间，可以比较不同短片怎样引导注意力。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 10.0,
+        "completeness": 9.5,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "8f15154b292e8e50",
+      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+      "title": "Weetap bank card clips together to make spending a shared experience",
+      "summary": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money",
+      "source": "Dezeen",
+      "category": "用户体验设计",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/weetap-bank-card-filament-multigenerational-families-sq-1024x1024.jpg",
+      "publishedAt": "2026-12-27T06:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 51.7,
+      "titleZh": "这张分成两半的银行卡要拼在一起才能使用",
+      "summaryZh": "苏格兰设计工作室设计了一张分体式银行卡，两部分连接后才能使用。团队希望借此鼓励不同年龄的家庭成员一起安排消费。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "苏格兰设计工作室设计了一张分体式银行卡，两部分连接后才能使用。团队希望借此鼓励不同年龄的家庭成员一起安排消费。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把共同决定变成拼合动作，也会带来一半遗失或另一人临时缺席的问题，补办流程值得和正常使用一起设计。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 3.0,
+        "completeness": 9.7,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "80bbd7a1223f1a46",
+      "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+      "title": "CITE LEOPARD / LOCALARCHITECTURE",
+      "summary": "La Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan. On the outskirts of Geneva, an entire section of the city is undergoing transformation. In this historically working-class neighbourhood, the traditional urban block has been reinterpreted around a shared garden courtyard, open to…",
+      "source": "ArchDaily",
+      "category": "建筑设计",
+      "image": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/medium_jpg/Le_opard_MG_001_Archdaily.jpg?1796729426",
+      "publishedAt": "2026-12-27T06:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.3,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/86ff/thumb_jpg/Le_opard_MG_019_Archdaily..jpg?1796729470"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8705/thumb_jpg/_paolacorsini_LPR_12_WEB_Archdaily.jpg?1796729520"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/c9d2/5068/a657/02b8/97f7/thumb_jpg/cite-leopard-localarchitecture_27.jpg?1798031851"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/86fd/thumb_jpg/Le_opard_MG_014_Archdaily..jpg?1796729483"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/medium_jpg/Le_opard_MG_001_Archdaily.jpg?1796729426"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86fb/medium_jpg/Le_opard_MG_011_Archdaily..jpg?1796729445"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/86fe/medium_jpg/Le_opard_MG_017_Archdaily..jpg?1796729452"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86fc/medium_jpg/Le_opard_MG_013_Archdaily..jpg?1796729464"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86fa/medium_jpg/Le_opard_MG_007_Archdaily.jpg?1796729425"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8701/medium_jpg/Le_opard_MG_022_Archdaily..jpg?1796729426"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8702/medium_jpg/Le_opard_MG_024_Archdaily..jpg?1796729502"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/c9d2/5068/a657/02b8/97f8/medium_jpg/cite-leopard-localarchitecture_25.jpg?1798031861"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/c9d2/70ad/ec54/dd7e/fa87/medium_jpg/cite-leopard-localarchitecture_26.jpg?1798031861"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b2b/c9d1/70ad/ec54/dd7e/fa86/medium_jpg/cite-leopard-localarchitecture_28.jpg?1798031851"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8706/medium_jpg/LeoFABRIZIO_PRELCO_USINE_STOCK_22-06-28_245_WEB_Archdaily.jpg?1796729486"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8707/medium_jpg/LEO_SITUATION.jpg?1796729460"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8708/medium_jpg/LEO_PLAN_RDC.jpg?1796729530"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/8709/medium_jpg/LEO_PLAN_ETAGE_AVEC_TEXTURES.jpg?1796729464"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/870a/medium_jpg/LEO_TYPOLOGIES.jpg?1796729411"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/870c/medium_jpg/LEO_COUPE_1.jpg?1796729421"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b17/ea3d/1c13/4b00/01b8/870b/medium_jpg/LEO_ELEVATIONS_DEPLIEES.jpg?1796729506"
+        }
+      ],
+      "titleZh": "日内瓦近郊旧工人街区启动首个更新街坊",
+      "summaryZh": "豹子城是卡鲁日东部总体规划首个开发街坊，所在的传统工人社区正经历成片更新。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "豹子城是卡鲁日东部总体规划首个开发街坊，所在的传统工人社区正经历成片更新。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "在更新前后的街区图上对照去车站、商店和邻居家的步行路线，能看出哪些原有联系被保留。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.3,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "aad19d4eb93e3ad7",
+      "url": "https://www.wallpaper.com/design-interiorsecem-karsli-suvetuz-emerging-designer-profile",
+      "title": "'I want to capture the joy of being alive': Ecem Karsli on metalwork and the natural world",
+      "summary": "One of our emerging designers to watch in 2027, Istanbul-based Ecem Karsli design studio Suvetuz bridges the gap between industrial fabrication and organic matter to spark a conversation about human intervention in the natural",
+      "source": "Wallpaper",
+      "category": "工业设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/uwnxpxwfwGSffcTenhYxy-1920-80.jpg",
+      "publishedAt": "2026-12-27T06:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 60.5,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/ywek6Rmau3oE7A5r53L59N-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/58J3uSySkxr4yPFVPSjS5U-1707-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/Z6X3ssqq94CB2JcLgUWaZa-1050-80.png"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/VCRp2f7NnsNQPsD7WiwnKh-1455-80.jpg"
+        }
+      ],
+      "titleZh": "伊斯坦布尔工作室让工业制造与有机材料相遇",
+      "summaryZh": "设计师埃杰姆·卡尔斯勒的工作室把工业制作与有机物质结合，借作品讨论人对自然的干预。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "设计师埃杰姆·卡尔斯勒的工作室把工业制作与有机物质结合，借作品讨论人对自然的干预。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "在规则构件与不规则材料相接的地方，观察哪一侧为另一侧调整形状，能读出设计者对材料差异的态度。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 12.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "09c534fa4f13a118",
+      "url": "https://www.wallpaper.com/architecture/residential/three-homes-for-entertaining",
+      "title": "Three homes we want to throw a party in – spectacular houses made for entertaining",
+      "summary": "From Australia to India and the Rocky Mountains, here are three homes tailored for hosting that we’d jump at for party",
+      "source": "Wallpaper",
+      "category": "空间设计",
+      "image": "https://cdn.mos.cms.futurecdn.net/jn8u5fgKJp8u5o6vNd28gV-1920-80.jpg",
+      "publishedAt": "2026-12-27T05:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 57.5,
+      "images": [
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/QNsw3cxZkWNZHMnS4vYTXJ-1680-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/dvkzG4MuiFDhFoiy6dzUSV-1920-80.jpg"
+        },
+        {
+          "url": "https://cdn.mos.cms.futurecdn.net/X84FmWPGjkMbi2Cod4HDhZ-1920-80.jpg"
+        }
+      ],
+      "titleZh": "从澳大利亚到落基山，三座为聚会设计的住宅",
+      "summaryZh": "住宅专题选择澳大利亚、印度和落基山地区的三个案例，关注私人住宅如何接待来访者和容纳聚会。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "住宅专题选择澳大利亚、印度和落基山地区的三个案例，关注私人住宅如何接待来访者和容纳聚会。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把端菜、添饮料和客人进门的路线画出来，比单看客厅面积更容易发现多人同时活动时的拥堵点。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 9.0,
+        "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "1a203815d7385cdd",
+      "url": "https://www.behance.net/gallery/260360925/FGD-Marus-CoffeeBrand-Visual-Refresh",
+      "title": "FGD&Marus Coffee??????????Brand Visual Refresh",
+      "summary": "Marus Coffee, a competition-born specialty coffee brand celebrating its fourth year since 2022, received a brand refresh by the FGD Team. The \"M\" logomark uses uniform rounded blocks to echo commercial espresso machines, softened by curved corners for a warm, minimalist tone. The new silver-and-blue palette conveys \"standard…",
+      "source": "Behance",
+      "category": "视觉设计",
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/c5cc2c260360925.Y3JvcCwyMDc3LDE2MjUsNDYsMA.jpg",
+      "publishedAt": "2026-12-27T03:30:07+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 42.6,
+      "images": [],
+      "titleZh": "咖啡品牌用圆角模块拼出意式咖啡机的轮廓",
+      "summaryZh": "品牌在创立四周年之际更新视觉系统，以等宽圆角块拼出字母标志，呼应商用意式咖啡机的形态，并采用银蓝配色。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "品牌在创立四周年之际更新视觉系统，以等宽圆角块拼出字母标志，呼应商用意式咖啡机的形态，并采用银蓝配色。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把标志缩小到杯盖贴纸的尺寸，再检查模块之间的空隙，能看出机器轮廓和字母是否仍然同时可辨。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 3.0,
+        "completeness": 9.6,
+        "source": 15.0
+      }
+    },
+    {
+      "id": "6b3f1c599fec72a9",
+      "url": "https://www.yankodesign.com/2026/12/26/this-handheld-3d-scanner-could-replace-several-specialized-scanners/",
+      "title": "This Handheld 3D Scanner Could Replace Several Specialized Scanners",
+      "summary": "This Handheld 3D Scanner Could Replace Several Specialized Scanners As much fun as it can be to design something from scratch, there are times when you already have an object you want to",
+      "source": "Yanko Design",
+      "category": "工业设计",
+      "image": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg",
+      "publishedAt": "2026-12-27T02:45:22+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 64.7,
+      "images": [
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-01.jpg"
+        },
+        {
+          "url": "https://www.yankodesign.com/images/design_news/2026/12/this-handheld-3d-scanner-could-replace-several-specialized-scanners/revopoint-miraco-2-02.jpg"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/055/921/797/bac43ffa4a3ac5ecc3f591fa738636af_original.webp?fit=scale-down&origin=ugc&q=92&v=1794903911&width=680&sig=w9VTAW1%2FuZbzsTbe6k9Cc85Pkf8qK2pAXnt9O581HxI%3D"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/055/921/808/c25eaf9ee666219ffbc8673e096a4d32_original.webp?fit=scale-down&origin=ugc&q=92&v=1794903971&width=680&sig=PC%2Be0avhT7YLw6SEYafoNnAX1hVTIuTT1fU6QN20s28%3D"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/055/922/383/a1f4cf5f6b0d32518d49be1f4847bcad_original.webp?fit=scale-down&origin=ugc&q=92&v=1794906917&width=680&sig=vHtcgA9ZdckVk%2FbytMkFzFBvc4RzUQfcyvfEpSrN7is%3D"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/055/922/191/6732749f9fff0834265bb4156506c79b_original.webp?fit=scale-down&origin=ugc&q=92&v=1794905940&width=680&sig=nCNn2qPUGrDMuw7NCtfxI9U5XVIFnazoxg3AhIyWF2M%3D"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/056/222/156/6fca546537624787ebd35b601c2394f6_original.gif?fit=scale-down&origin=ugc&q=92&v=1797493673&width=680&sig=WPJIEJfd%2F6Id75UjTRqKKiunYMOc6LOr97bQ%2F9Ah%2F%2BE%3D"
+        },
+        {
+          "url": "https://i.kickstarter.com/assets/055/921/858/85738c5aaf7ff389bab711e1e3c84838_original.webp?fit=scale-down&origin=ugc&q=92&v=1794904115&width=680&sig=g4AreMSbUJklrsQoXGcw0B9YkwRd1uAcRbyAPZE%2B06A%3D"
+        }
+      ],
+      "video": {
+        "provider": "youtube",
+        "id": "P7tBwCYZgUY",
+        "url": "https://www.youtube.com/embed/P7tBwCYZgUY",
+        "thumbnail": "https://i.ytimg.com/vi/P7tBwCYZgUY/hqdefault.jpg",
+        "title": "Meet Revopoint MIRACO 2 Standalone 3D Scanner | Scan in One, Create with Agents",
+        "author": "Revopoint 3D",
+        "duration": 0,
+        "verifiedAt": "2026-12-28T02:01:01+00:00"
+      },
+      "videoGallery": [
+        "https://i.ytimg.com/vi/P7tBwCYZgUY/hqdefault.jpg"
+      ],
+      "titleZh": "手持三维扫描器尝试兼顾多种采集需求",
+      "summaryZh": "报道介绍一款试图替代多台专用设备的手持三维扫描器，面向已有实物需要转为数字模型的场景。摘要没有提供跨设备对比测试。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "报道介绍一款试图替代多台专用设备的手持三维扫描器，面向已有实物需要转为数字模型的场景。摘要没有提供跨设备对比测试。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "用小型精细零件和大件家具各扫一次，再比较拼接误差和补洞时间，才容易判断一台设备能覆盖哪些任务。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 25.0,
+        "completeness": 9.7,
+        "source": 15.0
+      }
+    },
+    {
       "id": "9f2e7ebf0bb20e8d",
       "url": "https://www.yankodesign.com/2026/12/26/this-standing-desk-uses-folding-tripod-legs-to-give-your-room-back-after-work/",
       "title": "This Standing Desk Uses Folding Tripod Legs to Give Your Room Back After Work",
@@ -1074,6 +3290,82 @@
         "recency": 20.0,
         "media": 18.0,
         "completeness": 9.4,
+        "source": 24.0
+      }
+    },
+    {
+      "id": "f546c45649f4d838",
+      "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
+      "title": "Côté Bougie Flagship Store / Benhamou Studio",
+      "summary": "Designed by Benhamou Studio, under the direction of interior architect and creative director Youssef Benhamou, the Côté Bougie flagship store in Casablanca is a 107 m² space where architecture, materiality and light are made to work together. The candle house, born in Marrakech, needed a shop that would feel like an experience…",
+      "source": "ArchDaily",
+      "category": "空间设计",
+      "image": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/medium_jpg/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487",
+      "publishedAt": "2026-12-26T21:00:00+00:00",
+      "date": "2026-12-27",
+      "firstSeen": "2026-12-28",
+      "score": 66.6,
+      "images": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d8/medium_jpg/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93de/thumb_jpg/08_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604484"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93e2/thumb_jpg/12_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604518"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93dc/thumb_jpg/06_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604488"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93e1/thumb_jpg/11_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604514"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93d9/medium_jpg/02_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604471"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93da/medium_jpg/03_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604504"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93db/medium_jpg/04_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604473"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93dd/medium_jpg/07_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604495"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445b/3184/a500/0113/93df/medium_jpg/09_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604485"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445c/3184/a500/0113/93e4/medium_jpg/14_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604520"
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b25/445c/3184/a500/0113/93e5/medium_jpg/02_Plan_du_faux_plafond_-_Reflected_ceiling_plan.jpg?1797604552"
+        }
+      ],
+      "titleZh": "卡萨布兰卡香氛旗舰店用一百零七平方米呈现烛光与材质",
+      "summaryZh": "一家发源于马拉喀什的蜡烛品牌在卡萨布兰卡开设旗舰店，设计团队在一百零七平方米内协调建筑、材料与灯光。",
+      "reading": {
+        "basis": "feed",
+        "sections": [
+          {
+            "heading": "公开订阅摘要整理",
+            "paragraphs": [
+              "一家发源于马拉喀什的蜡烛品牌在卡萨布兰卡开设旗舰店，设计团队在一百零七平方米内协调建筑、材料与灯光。"
+            ]
+          },
+          {
+            "heading": "设计解读",
+            "paragraphs": [
+              "把烛身颜色、标签文字和器皿反光放在同一视野里观察，可以检查氛围照明有没有妨碍顾客辨认商品。"
+            ]
+          }
+        ]
+      },
+      "heat": {
+        "recency": 15.0,
+        "media": 18.0,
+        "completeness": 9.6,
         "source": 24.0
       }
     },
@@ -15313,100 +17605,6 @@
             "heading": "设计解读",
             "paragraphs": [
               "比较同一母题在草稿里的反复变化，可以看出哪些形状被保留为角色标志。"
-            ]
-          }
-        ]
-      },
-      "heat": {
-        "recency": 15.0,
-        "media": 18.0,
-        "completeness": 9.2,
-        "source": 24.0
-      }
-    },
-    {
-      "id": "05d27074b0061b02",
-      "url": "https://www.archdaily.com/1190196/health-beyond-the-hospital-architecture-for-care-and-well-being-in-2026",
-      "title": "Health Beyond the Hospital: Architecture for Care and Well-Being in 2026",
-      "summary": "By defining health as a state of physical, mental, and social well-being , rather than merely the absence of disease, the World Health Organization establishes an understanding of health that extends beyond the scope of medical care. This perspective also broadens our understanding of architecture's role in promoting health.…",
-      "source": "ArchDaily",
-      "category": "建筑设计",
-      "image": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241",
-      "publishedAt": "2026-12-22T07:30:00+00:00",
-      "date": "2026-12-22",
-      "firstSeen": "2026-12-23",
-      "score": 66.2,
-      "images": [
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/82e9/af8e/cd01/8aa2/1d97/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_16.jpg?1797030641"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8049/1c72/c96d/fef3/c865/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_8.jpg?1797029970"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8043/1c72/c96d/fef3/c861/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_7.jpg?1797029963"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8044/1c72/c96d/fef3/c862/thumb_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_4.jpg?1797029964"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/815a/af8e/cd01/8aa2/1d95/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_11.jpg?1797030241"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8049/af8e/cd01/8aa2/1d94/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_1.jpg?1797029970"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/815a/1c72/c96d/fef3/c868/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_10.jpg?1797030240"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/828e/1c72/c96d/fef3/c86e/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_12.jpg?1797030554"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/828e/af8e/cd01/8aa2/1d96/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_13.jpg?1797030548"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/828e/1c72/c96d/fef3/c86d/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_14.jpg?1797030548"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/828f/1c72/c96d/fef3/c86f/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_15.jpg?1797030554"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/804a/1c72/c96d/fef3/c866/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_2.jpg?1797029970"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8043/af8e/cd01/8aa2/1d92/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_3.jpg?1797029964"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8049/1c72/c96d/fef3/c864/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_5.jpg?1797029969"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8049/af8e/cd01/8aa2/1d93/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_6.jpg?1797029969"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/8048/1c72/c96d/fef3/c863/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_9.jpg?1797029969"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/836f/af8e/cd01/8aa2/1d9f/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_17.jpg?1797030775"
-        },
-        {
-          "url": "https://images.adsttc.com/media/images/6b1c/83da/af8e/cd01/8aa2/1da6/medium_jpg/designing-for-care-how-the-built-environment-addressed-health-and-well-being-in-2026_18.jpg?1797030881"
-        }
-      ],
-      "titleZh": "医院之外，建筑如何支持社区健康",
-      "summaryZh": "文章把身体、心理和社会交往放在一起讨论，拓展了医疗建筑之外的空间议题。",
-      "reading": {
-        "basis": "feed",
-        "sections": [
-          {
-            "heading": "公开订阅摘要整理",
-            "paragraphs": [
-              "文章把身体、心理和社会交往放在一起讨论，拓展了医疗建筑之外的空间议题。"
-            ]
-          },
-          {
-            "heading": "设计解读",
-            "paragraphs": [
-              "社区里有没有适合停下休息和自然交谈的位置，是可以通过实地步行检查的具体问题。"
             ]
           }
         ]
@@ -90830,6 +93028,7 @@
     {
       "date": "2026-12-23",
       "articleIds": [
+        "05d27074b0061b02",
         "e8d8c0d864fa445f",
         "a4156c5b35d333a3",
         "bf4ed93875545b45",
@@ -90869,7 +93068,6 @@
         "51be640590e94686",
         "44ed0dda8f696d04",
         "c9c89d98dfb3c59a",
-        "05d27074b0061b02",
         "f380de49a4357e7b",
         "f45e6111bbb8afc9",
         "80542bbd59c3d5c7",
@@ -91065,6 +93263,43 @@
         "8b7535b3a1cd3689"
       ],
       "updatedAt": "2026-12-27T09:57:33.320954+08:00"
+    },
+    {
+      "date": "2026-12-28",
+      "articleIds": [
+        "2566e718a303c7f1",
+        "dc47ae0a3021e02e",
+        "8c1923073ce6a170",
+        "21712ec3f4132107",
+        "2f0fe05f0d2df58a",
+        "18278166d67559b7",
+        "76efca87f5fed1c7",
+        "2fd28140572ba2cb",
+        "2d6a1701af21d87d",
+        "ef1fdf8fd034e4d3",
+        "e849b3af5bd3a071",
+        "386679160b23842d",
+        "b924cdcdbf258105",
+        "b10fccac66fff28c",
+        "ecd64e332f07c522",
+        "a38f2989be517aa8",
+        "b8913ce8ebc14693",
+        "46b014743c4d6cbb",
+        "f66303db09ce1b8a",
+        "ecb9bbfd0dd26ccb",
+        "6ed58be390331f35",
+        "27c67b9f9d54b148",
+        "6451f6da74fe7301",
+        "dd19104dacd94b5f",
+        "aad19d4eb93e3ad7",
+        "8f15154b292e8e50",
+        "80bbd7a1223f1a46",
+        "09c534fa4f13a118",
+        "1a203815d7385cdd",
+        "6b3f1c599fec72a9",
+        "f546c45649f4d838"
+      ],
+      "updatedAt": "2026-12-28T09:58:27.733410+08:00"
     }
   ],
   "rankingNote": "关注指数 100 分 = 时效 30 + 媒体 25 + 完整度 25 + 来源 20，依已核实字段计算，不是全网阅读量或点赞量。",
